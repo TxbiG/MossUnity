@@ -1,12 +1,8 @@
 {
   "name": "MossUnity.Editor",
   "rootNamespace": "MossUnity.Editor",
-  "references": [
-    "MossUnity.Runtime"
-  ],
-  "includePlatforms": [
-    "Editor"
-  ],
+  "references": [ "MossUnity.Runtime" ],
+  "includePlatforms": [ "Editor" ],
   "excludePlatforms": [],
   "allowUnsafeCode": false,
   "overrideReferences": false,
