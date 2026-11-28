@@ -16,8 +16,7 @@ Use MossSharp as the managed C# binding to Moss. MossUnity should provide the Un
 experience: components, inspectors, world lifecycle, transform synchronisation and editor
 tools. It should not reimplement Moss's physics engine.
 
-## Repository layout
-
+## Repository Structure
 ```text
 MossUnity/
 ├── package.json
@@ -65,11 +64,37 @@ This allows the Unity-facing API to be developed without fabricating MossSharp c
 - No claim of global physics replacement.
 - Future support for colliders, joints, queries, events and debug visualisation.
 
-## Roadmap
+## Documentation
+Comprehensive documentation is available in the [`docs/`](docs/README.md) directory:
 
-1. Audit MossSharp public source and its native dependency model.
-2. Implement the internal adapter using verified MossSharp APIs.
-3. Add world creation, fixed-step stepping and teardown.
-4. Add body and collider creation and transform synchronisation.
-5. Add queries, triggers and collision event dispatch.
-6. Add editor tooling, samples, platform packaging and tests.
+* Architecture overview
+* Rendering system design
+* Physics system design
+* Audio pipeline
+* Input system
+* Networking model
+* Platform backend architecture
+* Performance guidelines
+
+- [API cheatsheet](docs/Cheatsheet.md)
+- [API Reference](docs/API_Reference.md)
+- [Roadmap](docs/README.md#roadmap)
+
+
+## Required features
+- x86/x64
+  - Minimum: SSE2.
+  - Optional compile targets: SSE4.1, SSE4.2, AVX, AVX2, or AVX512.
+- ARM32/ARM64 
+  - NEON and FP16. 
+  - ARM32 can be built without any special CPU extensions.
+- Other Architectures
+  - RISC-V64/LoongArch64/PowerPC64LE support
+
+## Compiling
+- Moss Framework.
+- CMake 3.20 or newer.
+- C++ 17.
+
+## License
+Distributed under the [MIT License](LICENSE).
